@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-02",
   "providers": {
     "volcengine": {
       "doc_url": "https://www.volcengine.com/docs/82379/1928261",
@@ -11,6 +11,7 @@
         "ark-cli",
         "ark-cli-command-reference",
         "ark-cli-managed-agents",
+        "ark-cli-with-managed-agents",
         "ark-coding-plan-model-api",
         "ark-confidential-computing-whitepaper",
         "ark-docs-with-llms-txt",
